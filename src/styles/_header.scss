@@ -1,0 +1,22 @@
+@use './variables' as *;
+
+.site-header {
+  background: $white;
+}
+
+.site-logo__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: $color-primary-dark;
+}
+
+.nav-link {
+  color: $color-text;
+  font-weight: 600;
+}
+
+.nav-link.active,
+.nav-link:hover,
+.nav-link:focus {
+  color: $color-primary;
+}

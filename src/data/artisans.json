@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Boulangerie du Rhône",
+    "category": "alimentation",
+    "specialty": "Boulanger",
+    "location": "Lyon",
+    "rating": 4.8,
+    "about": "Boulangerie artisanale spécialisée dans les pains au levain, les viennoiseries maison et les produits de saison.",
+    "website": "https://example-boulangerie.fr",
+    "email": "contact@boulangerie-rhone.fr",
+    "top": true
+  },
+  {
+    "id": 2,
+    "name": "Atelier Bois Création",
+    "category": "fabrication",
+    "specialty": "Menuisier",
+    "location": "Annecy",
+    "rating": 4.9,
+    "about": "Création de mobilier sur mesure, agencements intérieurs et rénovations en bois massif.",
+    "website": "https://example-menuiserie.fr",
+    "email": "contact@atelierbois.fr",
+    "top": true
+  },
+  {
+    "id": 3,
+    "name": "Durand Couverture",
+    "category": "batiment",
+    "specialty": "Couvreur",
+    "location": "Clermont-Ferrand",
+    "rating": 4.7,
+    "about": "Travaux de toiture, isolation et réparation de couvertures pour particuliers et professionnels.",
+    "website": "",
+    "email": "contact@durand-couverture.fr",
+    "top": true
+  },
+  {
+    "id": 4,
+    "name": "Serrurerie Mont-Blanc",
+    "category": "services",
+    "specialty": "Serrurier",
+    "location": "Chambéry",
+    "rating": 4.6,
+    "about": "Dépannage, ouverture de porte, remplacement de serrure et sécurisation d’accès.",
+    "website": "https://example-serrurerie.fr",
+    "email": "contact@serrurerie-mb.fr",
+    "top": false
+  },
+  {
+    "id": 5,
+    "name": "Peinture Alpina",
+    "category": "batiment",
+    "specialty": "Peintre en bâtiment",
+    "location": "Grenoble",
+    "rating": 4.5,
+    "about": "Travaux de peinture intérieure et extérieure, revêtements muraux et finitions soignées.",
+    "website": "",
+    "email": "contact@alpina-peinture.fr",
+    "top": false
+  },
+  {
+    "id": 6,
+    "name": "Maison Savonier",
+    "category": "fabrication",
+    "specialty": "Savonnier",
+    "location": "Valence",
+    "rating": 4.8,
+    "about": "Fabrication artisanale de savons naturels et cosmétiques solides à base d’ingrédients locaux.",
+    "website": "https://example-savon.fr",
+    "email": "contact@maisonsavonier.fr",
+    "top": false
+  },
+  {
+    "id": 7,
+    "name": "Traiteur des Dombes",
+    "category": "alimentation",
+    "specialty": "Traiteur",
+    "location": "Bourg-en-Bresse",
+    "rating": 4.7,
+    "about": "Prestations traiteur pour événements privés et professionnels avec cuisine maison.",
+    "website": "https://example-traiteur.fr",
+    "email": "contact@traiteur-dombes.fr",
+    "top": false
+  },
+  {
+    "id": 8,
+    "name": "Lumière Couture",
+    "category": "services",
+    "specialty": "Couturière",
+    "location": "Saint-Étienne",
+    "rating": 4.9,
+    "about": "Retouches, créations textiles et confection sur mesure pour particuliers.",
+    "website": "",
+    "email": "contact@lumiere-couture.fr",
+    "top": false
+  }
+]

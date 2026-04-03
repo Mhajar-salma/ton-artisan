@@ -1,0 +1,43 @@
+@use './variables' as *;
+
+body {
+  color: $color-text;
+  background-color: $white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 1000;
+  background: $white;
+  color: $color-primary-dark;
+  padding: 0.75rem 1rem;
+  border: 2px solid $color-primary-dark;
+}
+
+a {
+  color: $color-primary-dark;
+}
+
+a:hover,
+a:focus {
+  color: $color-primary;
+}
+
+.btn-primary {
+  background-color: $color-primary;
+  border-color: $color-primary;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: $color-primary-dark;
+  border-color: $color-primary-dark;
+}

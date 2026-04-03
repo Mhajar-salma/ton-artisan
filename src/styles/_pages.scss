@@ -1,0 +1,5 @@
+@use './variables' as *;
+
+.hero-section {
+  background: linear-gradient(180deg, $color-bg-light 0%, $white 100%);
+}
